@@ -1,0 +1,513 @@
+77:47:41.992049 MainPower Log continuation - Log started 2025-11-22T13:01:11.618786800Z
+77:47:42.464508 USBPROXY usbLibGetDevices: Starting USB device enumeration
+77:47:42.562846 USBPROXY usbLibGetDevices: Found 5 USB devices, 0 captured
+77:47:45.530922 USBPROXY usbLibGetDevices: Starting USB device enumeration
+77:47:45.555745 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+77:47:45.555870 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+77:47:45.556059 USBPROXY usbLibGetDevices: Found 5 USB devices, 0 captured
+77:47:45.608032 USBPROXY USB: Unknown USB device detected (idVendor: 0x04f2, idProduct: 0xb6a6)
+77:47:45.919385 dns-monitor HostDnsMonitor: updating information
+77:47:45.919415 dns-monitor HostDnsMonitor: unchanged
+77:47:59.059409 dns-monitor HostDnsMonitor: updating information
+77:47:59.059465 dns-monitor HostDnsMonitor: unchanged
+77:52:53.844767 dns-monitor HostDnsMonitor: updating information
+77:52:53.848816 dns-monitor HostDnsMonitor: old information
+77:52:53.848846 dns-monitor   server 1: 10.0.0.2
+77:52:53.848853 dns-monitor   domain: gmi.edu
+77:52:53.848857 dns-monitor   no search string entries
+77:52:53.848862 dns-monitor HostDnsMonitor: new information
+77:52:53.848866 dns-monitor   no server entries
+77:52:53.848871 dns-monitor   no domain set
+77:52:53.848875 dns-monitor   no search string entries
+77:52:57.640666 dns-monitor HostDnsMonitor: updating information
+77:52:57.640718 dns-monitor HostDnsMonitor: old information
+77:52:57.640726 dns-monitor   no server entries
+77:52:57.640735 dns-monitor   no domain set
+77:52:57.640742 dns-monitor   no search string entries
+77:52:57.640749 dns-monitor HostDnsMonitor: new information
+77:52:57.640757 dns-monitor   server 1: 192.168.100.1
+77:52:57.640765 dns-monitor   no domain set
+77:52:57.640773 dns-monitor   no search string entries
+77:54:07.039327 dns-monitor HostDnsMonitor: updating information
+77:54:07.039388 dns-monitor HostDnsMonitor: old information
+77:54:07.039393 dns-monitor   server 1: 192.168.100.1
+77:54:07.039399 dns-monitor   no domain set
+77:54:07.039403 dns-monitor   no search string entries
+77:54:07.039407 dns-monitor HostDnsMonitor: new information
+77:54:07.039411 dns-monitor   server 1: 10.0.0.2
+77:54:07.039416 dns-monitor   domain: gmi.edu
+77:54:07.039420 dns-monitor   no search string entries
+78:05:02.212463 dns-monitor HostDnsMonitor: updating information
+78:05:02.212527 dns-monitor HostDnsMonitor: old information
+78:05:02.212532 dns-monitor   server 1: 10.0.0.2
+78:05:02.212538 dns-monitor   domain: gmi.edu
+78:05:02.212542 dns-monitor   no search string entries
+78:05:02.212547 dns-monitor HostDnsMonitor: new information
+78:05:02.212551 dns-monitor   server 1: 192.168.100.1
+78:05:02.212555 dns-monitor   no domain set
+78:05:02.212559 dns-monitor   no search string entries
+78:06:47.946668 dns-monitor HostDnsMonitor: updating information
+78:06:47.946748 dns-monitor HostDnsMonitor: old information
+78:06:47.946757 dns-monitor   server 1: 192.168.100.1
+78:06:47.946767 dns-monitor   no domain set
+78:06:47.946814 dns-monitor   no search string entries
+78:06:47.947020 dns-monitor HostDnsMonitor: new information
+78:06:47.947053 dns-monitor   server 1: 10.0.0.2
+78:06:47.947063 dns-monitor   domain: gmi.edu
+78:06:47.947071 dns-monitor   no search string entries
+78:06:50.124373 dns-monitor HostDnsMonitor: updating information
+78:06:50.124442 dns-monitor HostDnsMonitor: unchanged
+78:20:53.337667 dns-monitor HostDnsMonitor: updating information
+78:20:53.337892 dns-monitor HostDnsMonitor: unchanged
+78:44:02.565646 MainPower Host suspending: Paused 0 VMs
+79:56:36.439478 MainPower Host resumed: Resumed 0 VMs
+79:56:36.959829 USBPROXY usbLibGetDevices: Starting USB device enumeration
+79:56:36.971850 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+79:56:36.975479 USBPROXY usbLibGetDevices: Found 5 USB devices, 0 captured
+79:56:37.909102 dns-monitor HostDnsMonitor: updating information
+79:56:37.909133 dns-monitor HostDnsMonitor: unchanged
+79:56:38.455697 USBPROXY usbLibGetDevices: Starting USB device enumeration
+79:56:38.470656 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+79:56:38.470776 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+79:56:38.476696 USBPROXY usbLibGetDevices: Found 5 USB devices, 0 captured
+79:56:38.476772 USBPROXY USB: Unknown USB device detected (idVendor: 0x04f2, idProduct: 0xb6a6)
+79:57:21.238590 USBPROXY usbLibGetDevices: Starting USB device enumeration
+79:57:21.248578 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&1449f209&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+79:57:21.248793 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+79:57:21.248869 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+79:57:21.249014 USBPROXY usbLibGetDevices: Found 5 USB devices, 0 captured
+79:57:21.249046 USBPROXY USB: Unknown USB device detected (idVendor: 0x06cb, idProduct: 0x00df)
+79:57:22.823939 USBPROXY usbLibGetDevices: Starting USB device enumeration
+79:57:22.833426 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&1449f209&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+79:57:22.833622 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+79:57:22.833711 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+79:57:22.833860 USBPROXY usbLibGetDevices: Found 5 USB devices, 0 captured
+79:57:25.880653 USBPROXY usbLibGetDevices: Starting USB device enumeration
+79:57:25.891518 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&1449f209&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+79:57:25.891694 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+79:57:25.891784 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+79:57:25.891923 USBPROXY usbLibGetDevices: Found 5 USB devices, 0 captured
+79:59:25.325568 USBPROXY usbLibGetDevices: Starting USB device enumeration
+79:59:25.334369 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&1449f209&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+79:59:25.334588 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+79:59:25.334680 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+79:59:25.334859 USBPROXY usbLibGetDevices: Found 5 USB devices, 0 captured
+79:59:27.245443 USBPROXY usbLibGetDevices: Starting USB device enumeration
+79:59:27.253410 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&1449f209&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+79:59:27.253590 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+79:59:27.253720 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+79:59:27.253864 USBPROXY usbLibGetDevices: Found 5 USB devices, 0 captured
+80:01:17.933142 USBPROXY usbLibGetDevices: Starting USB device enumeration
+80:01:17.944170 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&1449f209&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+80:01:17.944414 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+80:01:17.944492 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+80:01:17.944649 USBPROXY usbLibGetDevices: Found 5 USB devices, 0 captured
+80:01:19.354233 USBPROXY usbLibGetDevices: Starting USB device enumeration
+80:01:19.363204 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&1449f209&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+80:01:19.363496 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+80:01:19.363630 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+80:01:19.363874 USBPROXY usbLibGetDevices: Found 5 USB devices, 0 captured
+80:01:25.023421 USBPROXY usbLibGetDevices: Starting USB device enumeration
+80:01:25.034182 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&1449f209&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+80:01:25.034367 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+80:01:25.034468 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+80:01:25.034615 USBPROXY usbLibGetDevices: Found 5 USB devices, 0 captured
+80:03:13.171467 USBPROXY usbLibGetDevices: Starting USB device enumeration
+80:03:13.183066 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&1449f209&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+80:03:13.183449 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+80:03:13.183561 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+80:03:13.183696 USBPROXY usbLibGetDevices: Found 5 USB devices, 0 captured
+80:04:02.015962 USBPROXY usbLibGetDevices: Starting USB device enumeration
+80:04:02.024905 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&1449f209&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+80:04:02.025100 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+80:04:02.025246 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+80:04:02.025501 USBPROXY usbLibGetDevices: Found 5 USB devices, 0 captured
+80:04:07.623767 USBPROXY usbLibGetDevices: Starting USB device enumeration
+80:04:07.634447 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&1449f209&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+80:04:07.634825 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+80:04:07.635003 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+80:04:07.635160 USBPROXY usbLibGetDevices: Found 5 USB devices, 0 captured
+80:06:03.586948 USBPROXY usbLibGetDevices: Starting USB device enumeration
+80:06:03.596824 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&1449f209&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+80:06:03.596996 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+80:06:03.597080 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+80:06:03.597235 USBPROXY usbLibGetDevices: Found 5 USB devices, 0 captured
+80:06:05.527095 USBPROXY usbLibGetDevices: Starting USB device enumeration
+80:06:05.536938 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&1449f209&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+80:06:05.537115 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+80:06:05.537195 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+80:06:05.537336 USBPROXY usbLibGetDevices: Found 5 USB devices, 0 captured
+80:10:03.663565 USBPROXY usbLibGetDevices: Starting USB device enumeration
+80:10:03.672586 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&1449f209&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+80:10:03.672811 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+80:10:03.672894 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+80:10:03.673038 USBPROXY usbLibGetDevices: Found 5 USB devices, 0 captured
+80:10:05.605423 USBPROXY usbLibGetDevices: Starting USB device enumeration
+80:10:05.614639 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&1449f209&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+80:10:05.614816 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+80:10:05.614926 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+80:10:05.615155 USBPROXY usbLibGetDevices: Found 5 USB devices, 0 captured
+80:12:04.761388 USBPROXY usbLibGetDevices: Starting USB device enumeration
+80:12:04.770515 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&1449f209&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+80:12:04.770793 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+80:12:04.770915 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+80:12:04.771235 USBPROXY usbLibGetDevices: Found 5 USB devices, 0 captured
+80:12:06.531403 USBPROXY usbLibGetDevices: Starting USB device enumeration
+80:12:06.570694 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&1449f209&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+80:12:06.571155 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+80:12:06.571326 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+80:12:06.571607 USBPROXY usbLibGetDevices: Found 5 USB devices, 0 captured
+80:12:07.218775 USBPROXY usbLibGetDevices: Starting USB device enumeration
+80:12:07.229609 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&1449f209&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+80:12:07.229884 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+80:12:07.229980 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+80:12:07.230179 USBPROXY usbLibGetDevices: Found 5 USB devices, 0 captured
+80:13:08.922463 USBPROXY usbLibGetDevices: Starting USB device enumeration
+80:13:08.932372 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&1449f209&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+80:13:08.933852 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+80:13:08.934746 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+80:13:08.935130 USBPROXY usbLibGetDevices: Found 5 USB devices, 0 captured
+80:13:14.510221 USBPROXY usbLibGetDevices: Starting USB device enumeration
+80:13:14.519669 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&1449f209&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+80:13:14.520159 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+80:13:14.520364 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+80:13:14.520715 USBPROXY usbLibGetDevices: Found 5 USB devices, 0 captured
+80:14:04.538131 USBPROXY usbLibGetDevices: Starting USB device enumeration
+80:14:04.548416 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&1449f209&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+80:14:04.549541 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+80:14:04.549660 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+80:14:04.549884 USBPROXY usbLibGetDevices: Found 5 USB devices, 0 captured
+80:14:06.152084 USBPROXY usbLibGetDevices: Starting USB device enumeration
+80:14:06.165528 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&1449f209&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+80:14:06.166037 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+80:14:06.166230 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+80:14:06.166529 USBPROXY usbLibGetDevices: Found 5 USB devices, 0 captured
+80:17:07.359006 USBPROXY usbLibGetDevices: Starting USB device enumeration
+80:17:07.369818 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&1449f209&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+80:17:07.370208 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+80:17:07.370379 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+80:17:07.370705 USBPROXY usbLibGetDevices: Found 5 USB devices, 0 captured
+80:17:08.797264 USBPROXY usbLibGetDevices: Starting USB device enumeration
+80:17:08.840731 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&1449f209&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+80:17:08.841097 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+80:17:08.841256 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+80:17:08.841591 USBPROXY usbLibGetDevices: Found 5 USB devices, 0 captured
+80:20:53.324414 USBPROXY usbLibGetDevices: Starting USB device enumeration
+80:20:53.335079 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&1449f209&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+80:20:53.335367 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+80:20:53.335505 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+80:20:53.335731 USBPROXY usbLibGetDevices: Found 5 USB devices, 0 captured
+80:20:55.083622 USBPROXY usbLibGetDevices: Starting USB device enumeration
+80:20:55.093604 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&1449f209&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+80:20:55.093901 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+80:20:55.094015 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+80:20:55.094215 USBPROXY usbLibGetDevices: Found 5 USB devices, 0 captured
+80:21:00.652614 USBPROXY usbLibGetDevices: Starting USB device enumeration
+80:21:00.663302 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&1449f209&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+80:21:00.663675 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+80:21:00.663851 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+80:21:00.664396 USBPROXY usbLibGetDevices: Found 5 USB devices, 0 captured
+80:22:26.293561 USBPROXY usbLibGetDevices: Starting USB device enumeration
+80:22:26.304296 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&1449f209&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+80:22:26.304612 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+80:22:26.304760 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+80:22:26.305003 USBPROXY usbLibGetDevices: Found 5 USB devices, 0 captured
+80:22:28.726403 USBPROXY usbLibGetDevices: Starting USB device enumeration
+80:22:28.737416 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&1449f209&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+80:22:28.737678 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+80:22:28.737795 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+80:22:28.737999 USBPROXY usbLibGetDevices: Found 5 USB devices, 0 captured
+80:23:03.324675 USBPROXY usbLibGetDevices: Starting USB device enumeration
+80:23:03.335314 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&1449f209&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+80:23:03.335952 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+80:23:03.336279 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+80:23:03.336674 USBPROXY usbLibGetDevices: Found 5 USB devices, 0 captured
+80:23:05.092004 USBPROXY usbLibGetDevices: Starting USB device enumeration
+80:23:05.103471 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&1449f209&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+80:23:05.103742 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+80:23:05.103854 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+80:23:05.104993 USBPROXY usbLibGetDevices: Found 5 USB devices, 0 captured
+80:23:10.390256 USBPROXY usbLibGetDevices: Starting USB device enumeration
+80:23:10.401526 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&1449f209&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+80:23:10.401922 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+80:23:10.402131 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+80:23:10.402471 USBPROXY usbLibGetDevices: Found 5 USB devices, 0 captured
+80:24:21.523647 USBPROXY usbLibGetDevices: Starting USB device enumeration
+80:24:21.534170 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&1449f209&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+80:24:21.534463 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+80:24:21.534612 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+80:24:21.534974 USBPROXY usbLibGetDevices: Found 5 USB devices, 0 captured
+80:24:23.634771 USBPROXY usbLibGetDevices: Starting USB device enumeration
+80:24:23.645121 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&1449f209&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+80:24:23.645381 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+80:24:23.645502 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+80:24:23.645702 USBPROXY usbLibGetDevices: Found 5 USB devices, 0 captured
+80:24:25.406912 USBPROXY usbLibGetDevices: Starting USB device enumeration
+80:24:25.418797 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&1449f209&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+80:24:25.419238 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+80:24:25.419420 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+80:24:25.419805 USBPROXY usbLibGetDevices: Found 5 USB devices, 0 captured
+80:25:10.259080 USBPROXY usbLibGetDevices: Starting USB device enumeration
+80:25:10.294869 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&1449f209&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+80:25:10.295237 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+80:25:10.295409 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+80:25:10.295683 USBPROXY usbLibGetDevices: Found 5 USB devices, 0 captured
+80:25:12.684853 USBPROXY usbLibGetDevices: Starting USB device enumeration
+80:25:12.697329 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&1449f209&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+80:25:12.697645 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+80:25:12.697764 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+80:25:12.698004 USBPROXY usbLibGetDevices: Found 5 USB devices, 0 captured
+80:26:19.549639 USBPROXY usbLibGetDevices: Starting USB device enumeration
+80:26:19.561319 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&1449f209&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+80:26:19.561728 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+80:26:19.562002 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+80:26:19.562700 USBPROXY usbLibGetDevices: Found 5 USB devices, 0 captured
+80:26:21.211308 USBPROXY usbLibGetDevices: Starting USB device enumeration
+80:26:21.221064 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&1449f209&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+80:26:21.221426 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+80:26:21.221624 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+80:26:21.221946 USBPROXY usbLibGetDevices: Found 5 USB devices, 0 captured
+80:27:12.171677 USBPROXY usbLibGetDevices: Starting USB device enumeration
+80:27:12.182210 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&1449f209&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+80:27:12.183398 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+80:27:12.183823 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+80:27:12.184950 USBPROXY usbLibGetDevices: Found 5 USB devices, 0 captured
+80:28:18.828025 USBPROXY usbLibGetDevices: Starting USB device enumeration
+80:28:18.840535 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&1449f209&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+80:28:18.840901 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+80:28:18.841084 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+80:28:18.842256 USBPROXY usbLibGetDevices: Found 5 USB devices, 0 captured
+80:28:24.479080 USBPROXY usbLibGetDevices: Starting USB device enumeration
+80:28:24.490393 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&1449f209&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+80:28:24.490871 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+80:28:24.491096 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+80:28:24.491446 USBPROXY usbLibGetDevices: Found 5 USB devices, 0 captured
+80:29:10.229806 USBPROXY usbLibGetDevices: Starting USB device enumeration
+80:29:10.239502 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&1449f209&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+80:29:10.239975 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+80:29:10.240206 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+80:29:10.240607 USBPROXY usbLibGetDevices: Found 5 USB devices, 0 captured
+80:30:17.859661 USBPROXY usbLibGetDevices: Starting USB device enumeration
+80:30:17.872549 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&1449f209&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+80:30:17.873180 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+80:30:17.874618 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+80:30:17.875748 USBPROXY usbLibGetDevices: Found 5 USB devices, 0 captured
+80:30:23.637936 USBPROXY usbLibGetDevices: Starting USB device enumeration
+80:30:23.649185 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&1449f209&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+80:30:23.649581 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+80:30:23.649719 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+80:30:23.650044 USBPROXY usbLibGetDevices: Found 5 USB devices, 0 captured
+80:31:12.033453 USBPROXY usbLibGetDevices: Starting USB device enumeration
+80:31:12.063887 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&1449f209&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+80:31:12.064197 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+80:31:12.064327 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+80:31:12.064553 USBPROXY usbLibGetDevices: Found 5 USB devices, 0 captured
+80:31:32.631856 MainPower Host suspending: Paused 0 VMs
+83:31:35.107786 USBPROXY usbLibGetDevices: Starting USB device enumeration
+83:31:35.133848 USBPROXY usbLibGetDevices: Found 5 USB devices, 0 captured
+83:31:35.134020 USBPROXY USB: Unknown USB device detected (idVendor: 0x06cb, idProduct: 0x00df)
+83:31:36.099889 dns-monitor HostDnsMonitor: updating information
+83:31:36.099981 dns-monitor HostDnsMonitor: old information
+83:31:36.099987 dns-monitor   server 1: 10.0.0.2
+83:31:36.099993 dns-monitor   domain: gmi.edu
+83:31:36.099998 dns-monitor   no search string entries
+83:31:36.100003 dns-monitor HostDnsMonitor: new information
+83:31:36.100007 dns-monitor   no server entries
+83:31:36.100011 dns-monitor   no domain set
+83:31:36.100015 dns-monitor   no search string entries
+88:17:34.508301          Saving settings file "C:\Users\faizs\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+88:17:34.519747          Finished saving settings file "C:\Users\faizs\.VirtualBox\VirtualBox.xml"
+88:17:34.591934 MainPower Host resumed: Resumed 0 VMs
+88:17:34.601187          Saving settings file "C:\Users\faizs\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+88:17:34.613052          Finished saving settings file "C:\Users\faizs\.VirtualBox\VirtualBox.xml"
+88:17:34.613383          Saving settings file "C:\Users\faizs\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+88:17:34.616233          Finished saving settings file "C:\Users\faizs\.VirtualBox\VirtualBox.xml"
+88:17:37.635002 USBPROXY usbLibGetDevices: Starting USB device enumeration
+88:17:37.663744 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+88:17:37.663866 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+88:17:37.664039 USBPROXY usbLibGetDevices: Found 5 USB devices, 0 captured
+88:17:37.664066 USBPROXY USB: Unknown USB device detected (idVendor: 0x04f2, idProduct: 0xb6a6)
+88:17:47.078421 dns-monitor HostDnsMonitor: updating information
+88:17:47.078569 dns-monitor HostDnsMonitor: old information
+88:17:47.078576 dns-monitor   no server entries
+88:17:47.078581 dns-monitor   no domain set
+88:17:47.078583 dns-monitor   no search string entries
+88:17:47.078586 dns-monitor HostDnsMonitor: new information
+88:17:47.078590 dns-monitor   server 1: 10.0.0.2
+88:17:47.078595 dns-monitor   domain: gmi.edu
+88:17:47.078598 dns-monitor   no search string entries
+88:17:50.625577 USBPROXY usbLibGetDevices: Starting USB device enumeration
+88:17:50.654360 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&1449f209&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+88:17:50.654774 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&1449f209&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+88:17:50.655480 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+88:17:50.655642 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+88:17:50.656000 USBPROXY usbLibGetDevices: Found 5 USB devices, 0 captured
+88:17:50.656067 USBPROXY USB: Unknown USB device detected (idVendor: 0x06cb, idProduct: 0x00df)
+88:17:51.163410 USBPROXY usbLibGetDevices: Starting USB device enumeration
+88:17:51.173705 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&1449f209&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+88:17:51.173840 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&1449f209&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+88:17:51.174067 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+88:17:51.174170 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+88:17:51.174330 USBPROXY usbLibGetDevices: Found 5 USB devices, 0 captured
+88:19:16.339788 dns-monitor HostDnsMonitor: updating information
+88:19:16.339830 dns-monitor HostDnsMonitor: unchanged
+88:56:06.772113 USBPROXY usbLibGetDevices: Starting USB device enumeration
+88:56:06.781240 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&1449f209&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+88:56:06.781464 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+88:56:06.781563 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+88:56:06.781759 USBPROXY usbLibGetDevices: Found 5 USB devices, 0 captured
+88:56:18.283830 USBPROXY usbLibGetDevices: Starting USB device enumeration
+88:56:18.293299 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&1449f209&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+88:56:18.315674 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+88:56:18.315867 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+88:56:18.316161 USBPROXY usbLibGetDevices: Found 5 USB devices, 0 captured
+88:56:18.878050 USBPROXY usbLibGetDevices: Starting USB device enumeration
+88:56:18.887516 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&1449f209&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+88:56:18.887915 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+88:56:18.888042 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+88:56:18.888252 USBPROXY usbLibGetDevices: Found 5 USB devices, 0 captured
+88:56:19.616291 USBPROXY usbLibGetDevices: Starting USB device enumeration
+88:56:19.624710 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&1449f209&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+88:56:19.625091 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+88:56:19.625254 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+88:56:19.625515 USBPROXY usbLibGetDevices: Found 5 USB devices, 0 captured
+88:56:26.133238 USBPROXY usbLibGetDevices: Starting USB device enumeration
+88:56:26.141706 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&1449f209&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+88:56:26.141959 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+88:56:26.142069 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+88:56:26.142432 USBPROXY usbLibGetDevices: Found 5 USB devices, 0 captured
+88:57:13.836077 dns-monitor HostDnsMonitor: updating information
+88:57:13.836146 dns-monitor HostDnsMonitor: old information
+88:57:13.836151 dns-monitor   server 1: 10.0.0.2
+88:57:13.836157 dns-monitor   domain: gmi.edu
+88:57:13.836162 dns-monitor   no search string entries
+88:57:13.836166 dns-monitor HostDnsMonitor: new information
+88:57:13.836170 dns-monitor   no server entries
+88:57:13.836175 dns-monitor   no domain set
+88:57:13.836179 dns-monitor   no search string entries
+88:57:17.222540 dns-monitor HostDnsMonitor: updating information
+88:57:17.222594 dns-monitor HostDnsMonitor: old information
+88:57:17.222599 dns-monitor   no server entries
+88:57:17.222604 dns-monitor   no domain set
+88:57:17.222608 dns-monitor   no search string entries
+88:57:17.222612 dns-monitor HostDnsMonitor: new information
+88:57:17.222617 dns-monitor   server 1: 10.0.0.2
+88:57:17.222622 dns-monitor   domain: gmi.edu
+88:57:17.222626 dns-monitor   no search string entries
+88:57:21.913447 dns-monitor HostDnsMonitor: updating information
+88:57:21.913489 dns-monitor HostDnsMonitor: unchanged
+88:57:32.210775 dns-monitor HostDnsMonitor: updating information
+88:57:32.210844 dns-monitor HostDnsMonitor: unchanged
+88:57:46.627526 USBPROXY usbLibGetDevices: Starting USB device enumeration
+88:57:46.636721 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&1449f209&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+88:57:46.636847 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&1449f209&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+88:57:46.637182 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+88:57:46.637317 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+88:57:46.637546 USBPROXY usbLibGetDevices: Found 5 USB devices, 0 captured
+88:57:50.082580 USBPROXY usbLibGetDevices: Starting USB device enumeration
+88:57:50.094782 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&1449f209&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+88:57:50.094936 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&1449f209&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+88:57:50.095246 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+88:57:50.095411 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+88:57:50.095737 USBPROXY usbLibGetDevices: Found 5 USB devices, 0 captured
+88:57:51.328167 dns-monitor HostDnsMonitor: updating information
+88:57:51.330227 dns-monitor HostDnsMonitor: old information
+88:57:51.330259 dns-monitor   server 1: 10.0.0.2
+88:57:51.330265 dns-monitor   domain: gmi.edu
+88:57:51.330270 dns-monitor   no search string entries
+88:57:51.330275 dns-monitor HostDnsMonitor: new information
+88:57:51.330279 dns-monitor   no server entries
+88:57:51.330284 dns-monitor   no domain set
+88:57:51.330288 dns-monitor   no search string entries
+88:57:52.665409 USBPROXY usbLibGetDevices: Starting USB device enumeration
+88:57:52.673911 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&1449f209&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+88:57:52.674120 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&1449f209&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+88:57:52.674576 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+88:57:52.674785 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+88:57:52.675138 USBPROXY usbLibGetDevices: Found 5 USB devices, 0 captured
+88:57:57.642179 dns-monitor HostDnsMonitor: updating information
+88:57:57.642237 dns-monitor HostDnsMonitor: old information
+88:57:57.642246 dns-monitor   no server entries
+88:57:57.642254 dns-monitor   no domain set
+88:57:57.642261 dns-monitor   no search string entries
+88:57:57.642269 dns-monitor HostDnsMonitor: new information
+88:57:57.642276 dns-monitor   server 1: 192.168.100.1
+88:57:57.642284 dns-monitor   no domain set
+88:57:57.642291 dns-monitor   no search string entries
+88:58:47.834553 dns-monitor HostDnsMonitor: updating information
+88:58:47.834629 dns-monitor HostDnsMonitor: old information
+88:58:47.834638 dns-monitor   server 1: 192.168.100.1
+88:58:47.834648 dns-monitor   no domain set
+88:58:47.834655 dns-monitor   no search string entries
+88:58:47.834663 dns-monitor HostDnsMonitor: new information
+88:58:47.834670 dns-monitor   no server entries
+88:58:47.834677 dns-monitor   no domain set
+88:58:47.834684 dns-monitor   no search string entries
+88:58:49.944560 dns-monitor HostDnsMonitor: updating information
+88:58:49.944598 dns-monitor HostDnsMonitor: old information
+88:58:49.944602 dns-monitor   no server entries
+88:58:49.944608 dns-monitor   no domain set
+88:58:49.944612 dns-monitor   no search string entries
+88:58:49.944616 dns-monitor HostDnsMonitor: new information
+88:58:49.944621 dns-monitor   server 1: 10.0.0.2
+88:58:49.944626 dns-monitor   domain: gmi.edu
+88:58:49.944630 dns-monitor   no search string entries
+88:58:54.252167 dns-monitor HostDnsMonitor: updating information
+88:58:54.252209 dns-monitor HostDnsMonitor: unchanged
+88:59:42.098823 USBPROXY usbLibGetDevices: Starting USB device enumeration
+88:59:42.115506 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&1449f209&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+88:59:42.115656 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&1449f209&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+88:59:42.115931 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+88:59:42.116172 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+88:59:42.116426 USBPROXY usbLibGetDevices: Found 5 USB devices, 0 captured
+89:00:36.829061 dns-monitor HostDnsMonitor: updating information
+89:00:36.829132 dns-monitor HostDnsMonitor: old information
+89:00:36.829137 dns-monitor   server 1: 10.0.0.2
+89:00:36.829143 dns-monitor   domain: gmi.edu
+89:00:36.829147 dns-monitor   no search string entries
+89:00:36.829152 dns-monitor HostDnsMonitor: new information
+89:00:36.829157 dns-monitor   server 1: 10.247.133.31
+89:00:36.829161 dns-monitor   no domain set
+89:00:36.829165 dns-monitor   no search string entries
+89:01:05.108372 dns-monitor HostDnsMonitor: updating information
+89:01:05.108510 dns-monitor HostDnsMonitor: unchanged
+89:19:16.338485 dns-monitor HostDnsMonitor: updating information
+89:19:16.338545 dns-monitor HostDnsMonitor: unchanged
+89:31:04.272341 dns-monitor HostDnsMonitor: updating information
+89:31:04.272641 dns-monitor HostDnsMonitor: unchanged
+89:46:19.551740 dns-monitor HostDnsMonitor: updating information
+89:46:19.551817 dns-monitor HostDnsMonitor: old information
+89:46:19.551822 dns-monitor   server 1: 10.247.133.31
+89:46:19.551828 dns-monitor   no domain set
+89:46:19.551832 dns-monitor   no search string entries
+89:46:19.551837 dns-monitor HostDnsMonitor: new information
+89:46:19.551841 dns-monitor   server 1: 192.168.100.1
+89:46:19.551845 dns-monitor   no domain set
+89:46:19.551849 dns-monitor   no search string entries
+89:46:31.116161 dns-monitor HostDnsMonitor: updating information
+89:46:31.116221 dns-monitor HostDnsMonitor: old information
+89:46:31.116231 dns-monitor   server 1: 192.168.100.1
+89:46:31.116240 dns-monitor   no domain set
+89:46:31.116247 dns-monitor   no search string entries
+89:46:31.116267 dns-monitor HostDnsMonitor: new information
+89:46:31.116279 dns-monitor   server 1: 10.247.133.31
+89:46:31.116287 dns-monitor   no domain set
+89:46:31.116294 dns-monitor   no search string entries
+89:46:47.445473 dns-monitor HostDnsMonitor: updating information
+89:46:47.445592 dns-monitor HostDnsMonitor: unchanged
+89:47:01.820804 USBPROXY usbLibGetDevices: Starting USB device enumeration
+89:47:01.838544 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&1449f209&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+89:47:01.843972 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+89:47:01.847675 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+89:47:01.848287 USBPROXY usbLibGetDevices: Found 5 USB devices, 0 captured
+89:47:05.276973 USBPROXY usbLibGetDevices: Starting USB device enumeration
+89:47:05.288218 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&1449f209&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+89:47:05.288539 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 3
+89:47:05.288675 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&374b9466&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 4
+89:47:05.289000 USBPROXY usbLibGetDevices: Found 5 USB devices, 0 captured
+89:47:07.326294 main     VirtualBox: object deletion starts
+89:47:07.330156 main     ERROR [COM]: aRC=VBOX_E_OBJECT_IN_USE (0x80bb000c) aIID={7d510820-a678-4730-a862-818dcd3fbed0} aComponent={MediumWrap} aText={Medium 'C:\Users\faizs\VirtualBox VMs\BasicsLinuxCommand_MuhammadFaizSyahmiBinMohdRohaizad_DSWE2\kubuntu u pun buntu.vdi' cannot be closed because it is still attached to 1 virtual machines}, preserve=false aResultDetail=0
+89:47:07.348758 main     HostDnsMonitor: shutting down ...
+89:47:07.349276 main     HostDnsMonitor: shut down
+89:47:07.355418 Watcher  ERROR [COM]: aRC=E_ACCESSDENIED (0x80070005) aIID={2ce10519-3c09-45d8-a12d-e887786146b7} aComponent={VirtualBoxWrap} aText={The object is not ready}, preserve=false aResultDetail=0
+89:47:07.357095 main     VirtualBox: object deleted
